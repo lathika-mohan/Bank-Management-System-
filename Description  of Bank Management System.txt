@@ -1,0 +1,9 @@
+This Bank Management System is a console-based application developed using C++ programming language and Object-Oriented Programming (OOP) concepts. The main objective of this project is to simulate the basic operations performed in a banking system and provide a simple, user-friendly interface for managing customer accounts.
+
+The project allows users to create and manage multiple bank accounts efficiently through a menu-driven system. Initially, the program stores details of five predefined account holders, and users can also create unlimited new accounts dynamically during runtime. Each account stores important details such as the account holder’s name, account number, and account balance.
+
+The system provides several banking functionalities including depositing money, withdrawing money, transferring funds between accounts, displaying individual account details, searching for accounts using account numbers, deleting existing accounts, and viewing all stored account details. It also calculates the total balance available across all accounts in the bank.
+
+The project uses vectors for dynamic data storage and classes to implement core banking operations. Functions are designed to ensure secure and valid transactions by checking conditions such as insufficient balance, duplicate account numbers, and invalid transaction amounts.
+
+Additionally, the application includes a baby blue themed console interface to enhance the overall appearance and improve user interaction. This project demonstrates the practical implementation of concepts such as classes, objects, encapsulation, vectors, loops, conditional statements, and functions in C++.
